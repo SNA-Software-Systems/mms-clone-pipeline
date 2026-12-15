@@ -19,6 +19,7 @@ env:
      SNA-Software-Systems/memorial-management-system-demonstration-copy
      SNA-Software-Systems/allerton-memorial-services-ltd
      SNA-Software-Systems/j-gumbrill-monumental-masons
+     SNA-Software-Systems/lewis-memorials
      
   # Base44 app IDs of the clone apps, same order as the repos above
   CLONE_APP_IDS: |
@@ -30,7 +31,7 @@ env:
      6ad5f0a9587fa9daa22fc410
      6ae46d0bf491c700dbfad4ee
      6af30144dedad68f20173ef7
-
+     6b210de4501b2465fd025292
      
 jobs:
   propagate:
